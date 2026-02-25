@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Full Stack Flow</title>
+
+<style>
+/* ===== Background ===== */
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+/* ===== Container ===== */
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* ===== Base Card Style ===== */
+.box {
+  width: 340px;
+  padding: 18px;
+  text-align: center;
+  color: white;
+  font-size: 17px;
+  letter-spacing: 0.5px;
+
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.15);
+
+  transition: all 0.35s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+/* subtle glow on hover for all */
+.box:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* ===== HTML → structure emphasis ===== */
+.html:hover {
+  border: 1px solid #ff7043;
+  box-shadow: 0 0 20px rgba(255,112,67,0.6);
+}
+
+/* ===== CSS → colorful gradient animation ===== */
+.css:hover {
+  color: white;
+  background: linear-gradient(60deg, #ff7a18, #ffb347, #6dd5ed, #2193b0);
+  background-size: 300% 300%;
+  animation: gradientMove 2s infinite alternate;
+}
+
+@keyframes gradientMove {
+  from { background-position: left; }
+  to { background-position: right; }
+}
+
+/* ===== JavaScript → alive pulse ===== */
+.js:hover {
+  background: rgba(255, 214, 0, 0.15);
+  box-shadow: 0 0 25px rgba(255, 214, 0, 0.9);
+  animation: pulse 0.9s infinite alternate;
+}
+
+@keyframes pulse {
+  from { transform: scale(1.02); }
+  to { transform: scale(1.07); }
+}
+
+/* ===== Node → server energy glow ===== */
+.node:hover {
+  background: rgba(76, 175, 80, 0.15);
+  box-shadow: 0 0 25px rgba(76,175,80,0.9);
+}
+
+/* ===== Express → routing movement ===== */
+.express:hover {
+  background: rgba(33, 150, 243, 0.15);
+  transform: translateX(12px) scale(1.02);
+}
+
+/* ===== MongoDB → stacked data bars ===== */
+.mongo:hover::after {
+  content: "";
+  position: absolute;
+  bottom: 10px;
+  left: 12%;
+  width: 76%;
+  height: 6px;
+  background: #4caf50;
+  border-radius: 3px;
+  box-shadow:
+    0 -10px #66bb6a,
+    0 -20px #81c784;
+}
+
+/* ===== Final result → premium highlight ===== */
+.full:hover {
+  background: linear-gradient(135deg, #000000, #434343);
+  box-shadow: 0 0 30px rgba(255,255,255,0.6);
+  letter-spacing: 1px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="box html">Browser sees HTML</div>
+  <div class="box css">CSS styles it</div>
+  <div class="box js">JavaScript makes it alive</div>
+  <div class="box node">Node.js runs JS on the SERVER</div>
+  <div class="box express">Express handles routes / APIs</div>
+  <div class="box mongo">MongoDB stores the data</div>
+  <div class="box full">Full Stack App!!!</div>
+
+</div>
+
+</body>
+</html>
